@@ -1,0 +1,44 @@
+# ==============================================================================
+# Configuration file for the multimodal sentiment analysis XAI pipeline.
+#
+# Paths are relative to the project root. Run scripts from the repository root
+# (e.g. `python train.py --config config.yaml`).
+# ==============================================================================
+
+# ---- Model architecture ------------------------------------------------------
+model:
+  # bert-base-multilingual-cased handles Ukrainian text (unlike bert-base-uncased)
+  text_encoder: 'bert-base-multilingual-cased'
+  image_encoder: 'google/vit-base-patch16-224-in21k'
+  image_patch_size: 16        # Must match the image_encoder (patch16 -> 16)
+  hidden_dim: 768             # BERT/ViT base hidden size
+  num_labels: 3               # Positive, Negative, Neutral
+  dropout: 0.1
+
+# ---- Dataset -----------------------------------------------------------------
+data:
+  dataset_path: './data/revitalize_sent_mm.csv'
+  image_dir: './data/images/'
+  text_col: 'text'
+  image_col: 'image_filename'
+  label_col: 'sentiment_label'
+  split_col: 'split'          # Column used to filter train / validation / test
+  max_length: 128             # Max sequence length for the tokenizer
+  image_size: 224
+
+# ---- Training ----------------------------------------------------------------
+training:
+  output_dir: './results/model_checkpoints'
+  batch_size: 16
+  epochs: 5
+  learning_rate: 2.0e-5
+  weight_decay: 0.01
+  warmup_steps: 0
+  seed: 42
+  device: 'cuda'              # 'cuda' or 'cpu' — falls back to CPU if unavailable
+
+# ---- Explainable AI ----------------------------------------------------------
+xai:
+  ig_steps: 50                # Integrated Gradients integration steps
+  attention_layer_idx: -1     # Which transformer layer to read attention from (-1 = last)
+  output_dir: './results/explanations'

@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying paper."
+title: "Explainable artificial intelligence for multimodal sentiment analysis in revitalization project management"
+type: software
+authors:
+  - family-names: Dolhopolov
+    given-names: Serhii
+    orcid: "https://orcid.org/0000-0001-9418-0943"
+    affiliation: "Kyiv National University of Construction and Architecture, Department of Information Technologies"
+  - family-names: Riabchun
+    given-names: Yuliia
+    orcid: "https://orcid.org/0000-0002-8320-4038"
+    affiliation: "Kyiv National University of Construction and Architecture, Department of Information Technologies"
+  - family-names: Delembovskyi
+    given-names: Maksym
+    orcid: "https://orcid.org/0000-0002-6543-0701"
+    affiliation: "Kyiv National University of Construction and Architecture, Department of Cybersecurity and Computer Engineering"
+  - family-names: Molodid
+    given-names: Oleksandr
+    orcid: "https://orcid.org/0000-0001-8781-6579"
+    affiliation: "Kyiv National University of Civil Engineering and Architecture, Department of Construction Technologies"
+preferred-citation:
+  type: article
+  title: "Explainable artificial intelligence for multimodal sentiment analysis in revitalization project management"
+  authors:
+    - family-names: Dolhopolov
+      given-names: Serhii
+    - family-names: Riabchun
+      given-names: Yuliia
+    - family-names: Delembovskyi
+      given-names: Maksym
+    - family-names: Molodid
+      given-names: Oleksandr
+  journal: "Radioelectronic and Computer Systems"
+  year: 2025
+  issue: 4
+  url: "https://nti.khai.edu/ojs/index.php/reks/article/view/reks.2025.4.07/2946"
+keywords:
+  - explainable artificial intelligence
+  - multimodal sentiment analysis
+  - integrated gradients
+  - attention mechanism
+  - vision transformer
+  - BERT
+  - revitalization project management
+license: MIT
+repository-code: "https://github.com/<org>/revitalization-msa-xai"

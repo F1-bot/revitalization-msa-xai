@@ -1,0 +1,7 @@
+id,text,image_filename,sentiment_label,split,source
+1,"На Київщині завершено відновлення мосту через річку Здвиж, зруйнованого ще у лютому 2022 року.",image-01.png,Positive,train,OfficialChannel
+2,"Знищені багатоповерхівки, дорожнє покриття, повалені дерева та спалені авто.",image-02.jpg,Negative,train,NewsSiteY
+3,"На Київщині завершено відновлення мосту через річку Здвиж, зруйнованого ще у лютому 2022 року.",image-01.png,Positive,validation,OfficialChannel
+4,"Знищені багатоповерхівки, дорожнє покриття, повалені дерева та спалені авто.",image-02.jpg,Negative,validation,NewsSiteY
+5,"На Київщині завершено відновлення мосту через річку Здвиж, зруйнованого ще у лютому 2022 року.",image-01.png,Positive,test,OfficialChannel
+6,"Знищені багатоповерхівки, дорожнє покриття, повалені дерева та спалені авто.",image-02.jpg,Negative,test,NewsSiteY

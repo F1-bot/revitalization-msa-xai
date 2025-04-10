@@ -1,0 +1,61 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Trained model weights (too large for Git — publish via HF Hub or GitHub Releases)
+*.pt
+*.pth
+*.bin
+*.safetensors
+results/model_checkpoints/
+
+# Hugging Face cache
+.cache/
+.huggingface/
+
+# Generated runtime outputs (keep examples/ curated separately)
+results/explanations/*.png
+!results/explanations/.gitkeep
+
+# Logs
+*.log
+logs/
+runs/
+wandb/
+
+# Distribution
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Office lockfiles
+~$*
+
+# Anything we never want from data/
+data/images/*.docx
+data/images/*.doc
+data/images/*.pdf
